@@ -1,0 +1,7 @@
+{
+  "name": "Tiểu học Nậm Ngám | Hệ thống Đánh giá Tiểu học KNTT",
+  "description": "Ứng dụng kiểm tra và đánh giá năng lực học sinh Tiểu học theo bộ sách Kết nối tri thức, hỗ trợ phân tích điểm mạnh yếu bằng AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
